@@ -28,7 +28,7 @@ Busco oportunidades que permitam aplicar meus conhecimentos, desenvolver novas h
 - JavaScript
 - Git
 - GitHub
-- Python
+- #python
 - Banco de Dados
 
 > Esta seção pode ser atualizada conforme novas tecnologias forem estudadas e utilizadas em projetos práticos.
